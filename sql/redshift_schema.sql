@@ -1,0 +1,21 @@
+CREATE TABLE customer_analytics (
+    cust_id VARCHAR(20) PRIMARY KEY,
+    balance FLOAT,
+    balance_frequency FLOAT,
+    purchases FLOAT,
+    oneoff_purchases FLOAT,
+    installments_purchases FLOAT,
+    cash_advance FLOAT,
+    purchases_frequency FLOAT,
+    oneoff_purchases_frequency FLOAT,
+    purchases_installments_frequency FLOAT,
+    cash_advance_frequency FLOAT,
+    cash_advance_trx INT,
+    purchases_trx INT,
+    credit_limit FLOAT,
+    payments FLOAT,
+    minimum_payments FLOAT,
+    prc_full_payment FLOAT,
+    tenure INT,
+    usage_ratio FLOAT
+);
